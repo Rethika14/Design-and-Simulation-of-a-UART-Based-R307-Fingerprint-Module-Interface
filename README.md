@@ -1,0 +1,2 @@
+# Design-and-Simulation-of-a-UART-Based-R307-Fingerprint-Module-Interface
+Designed and simulated a Verilog RTL interface for the R307 fingerprint sensor, integrating UART TX/RX, baud-rate generation, &amp; FSM-based command control. Implemented a 5-step command sequence with ACK parsing, checksum validation, timeout, and framing-error handling. Verified communication timing &amp; command sequencing through functional simulation.
